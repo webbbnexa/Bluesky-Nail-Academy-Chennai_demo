@@ -1,0 +1,54 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bluesky Nail Academy | Nail Salon and Training, Chennai</title>
+<link href="https://fonts.googleapis.com/css2?family=Gilda+Display&family=Hanken+Grotesk:wght@300;400;500&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css"></head><body>
+<p class="demo">Frontend demo. Bookings and enquiries are not real and confirm no appointment or course seat.</p>
+<header class="nav" id="nav"><a href="#home" class="mark">Bluesky<small>Nail Academy</small></a>
+<button class="burger" id="burger" aria-label="Menu" aria-expanded="false"><i></i><i></i><i></i></button>
+<nav id="menu"><a href="#home">Home</a><a href="#about">About</a><a href="#services">Nail Services</a><a href="#courses">Courses</a><a href="#gallery">Gallery</a><a href="#reviews">Reviews</a><a href="#contact">Contact</a><a href="#book" class="cta">Book Online</a></nav></header>
+
+<section class="hero" id="home"><p class="eyebrow">Bluesky Nail Academy · Chennai</p><h1>Beautiful Nails. Beautifully You.</h1>
+<p class="lede">Discover the art of beautiful nails, personalized care and professional nail education at Bluesky Nail Academy.</p>
+<div class="row"><a class="btn solid" href="#services">Explore Nail Services</a><a class="btn ghost" href="#book">Book an Appointment</a></div>
+<p class="trust">5.0 ★ | 130 Google Reviews</p>
+<div class="tri"><img src="nude-nails.png" alt="Soft nude nails"><img class="mid" src="french-nails.png" alt="French manicure nails"><img src="academy-training.png" alt="Students training at Bluesky Nail Academy"></div></section>
+
+<section class="about" id="about"><div class="ph"><img class="dom" src="academy-logo-wall.png" alt="Students at work beneath the Bluesky Nail Academy sign"><img class="ov" src="nude-nails.png" alt="Nude manicure"></div>
+<div class="at"><p class="eyebrow">Discover Bluesky</p><h2>Where Creativity Meets the Art of Nails.</h2><p>Bluesky Nail Academy offers nail services and nail art education in Chennai, with care taken over every design.</p>
+<ul><li>Professional Nail Art</li><li>Practical Learning Experience</li><li>Personalized Attention</li><li>Creative Nail Designs</li></ul></div></section>
+
+<section class="svc" id="services"><div class="hd"><h2>Nail Services</h2><p>Prices are on enquiry. Photos are placeholders from the studio's own images.</p></div><div id="svcList"></div></section>
+
+<section class="acad" id="courses"><div class="hd"><p class="eyebrow">The Academy</p><h2>Turn Your Creativity Into an Art.</h2><p>Explore professional nail art training with practical learning and creative techniques.</p></div>
+<div class="feat"><img src="academy-training.png" alt="Students learning nail art"><div><p class="eyebrow">Illustrative course</p><h3>21-Day Nail Art Course</h3><p>Inspired by a customer review. Schedule, fees and details are subject to confirmation with the academy.</p><button class="btn solid" data-c="21-Day Nail Art Course">Enquire About Course</button></div></div>
+<div class="crs" id="crsList"></div></section>
+
+<section class="why" id="why"><h2>Why Bluesky</h2><div class="strip"><div><b>✦</b>Personalized Attention</div><div><b>❖</b>Creative Nail Designs</div><div><b>✧</b>Comfortable Learning Environment</div><div><b>❈</b>Practical Training</div><div><b>✺</b>Nail Care Experience</div></div></section>
+
+<section class="gal" id="gallery"><div class="hd"><h2>Gallery</h2><p>Studio photographs; categories are sample groupings for this demo.</p></div><div class="filters" id="filters"></div><div class="masonry" id="masonry"></div></section>
+
+<section class="book" id="book"><div class="hd"><h2>Book Online</h2><p>Frontend demo. Time slots are sample slots, not real availability.</p></div>
+<div class="bx"><div class="tabs"><button class="on" data-t="s">Book a nail service</button><button data-t="c">Enquire about a course</button></div>
+<form id="sf" novalidate><ol class="st" id="st"></ol>
+<div class="step" data-s="1"><h3>Select service</h3><div class="chips" id="sChips"></div></div>
+<div class="step" data-s="2"><h3>Date and time</h3><label class="dt">Preferred date<input type="date" name="date"><em></em></label><p class="small">Demo slots</p><div class="chips" id="tChips"></div><em id="te"></em></div>
+<div class="step" data-s="3"><h3>Your details</h3><div class="fg"><label>Full name<input name="name"><em></em></label><label>Mobile number<input name="phone" type="tel"><em></em></label><label>Email (optional)<input name="email" type="email"><em></em></label><label class="w">Additional requirements<textarea name="notes" rows="3"></textarea></label></div></div>
+<div class="step" data-s="4"><h3>Review and submit</h3><dl id="rev"></dl></div>
+<div class="bn"><button type="button" class="btn ghost-d" id="bk">Back</button><button type="button" class="btn solid" id="nx">Continue</button></div></form>
+<form id="cfm" novalidate hidden><h3>Course enquiry</h3><div class="fg"><label>Student name<input name="name"><em></em></label><label>Phone number<input name="phone" type="tel"><em></em></label><label>Email<input name="email" type="email"><em></em></label>
+<label>Interested course<select name="course" id="cs"><option value="">Select</option></select><em></em></label><label>Preferred batch<select name="batch"><option value="">Select</option><option>Morning</option><option>Afternoon</option><option>Weekend</option></select><em></em></label>
+<label>Learning experience<select name="exp"><option value="">Select</option><option>Beginner</option><option>Experienced</option></select><em></em></label><label class="w">Additional questions<textarea name="notes" rows="3"></textarea></label></div><div class="bn"><span></span><button class="btn solid" type="submit">Submit enquiry</button></div></form></div></section>
+
+<section class="rev" id="reviews"><p class="eyebrow">5.0 / 5 · 130 Google Reviews</p><div class="q" id="q"></div><div class="qc"><button id="qp" aria-label="Previous">‹</button><button id="qn" aria-label="Next">›</button></div></section>
+
+<section class="contact" id="contact"><div class="ci"><h2>Visit us</h2><p><b>Bluesky Nail Academy</b><br>No. 15, 7, Dr Gurusamy Road, Chetpet, Chennai, Tamil Nadu 600031</p><p>Phone: <a href="tel:+918828659770">088286 59770</a><br>Website: <a href="https://blueskynailacademy.in" target="_blank" rel="noopener">blueskynailacademy.in</a><br>Open until 7 PM. <em>Please confirm the full weekly timings.</em></p>
+<div class="row"><a class="btn solid" href="tel:+918828659770">Call now</a><a class="btn solid" target="_blank" rel="noopener" href="https://wa.me/918828659770?text=Hello%20Bluesky%20Nail%20Academy%2C%20I%27d%20like%20to%20enquire.">WhatsApp</a><a class="btn ghost-d" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=Bluesky+Nail+Academy+Dr+Gurusamy+Road+Chetpet+Chennai">Get Directions</a></div>
+<form id="cf" novalidate><input name="n" placeholder="Your name"><input name="p" placeholder="Phone number"><textarea name="m" rows="3" placeholder="Message"></textarea><button class="btn solid" type="submit">Send message</button><p id="cm" role="status"></p></form></div>
+<iframe title="Map" loading="lazy" src="https://www.google.com/maps?q=Bluesky+Nail+Academy+Dr+Gurusamy+Road+Chetpet+Chennai&output=embed"></iframe></section>
+
+<section class="faq" id="faq"><h2>Questions</h2><div id="faqList"></div></section>
+
+<footer><div class="f4"><div><b class="mark">Bluesky Nail Academy</b><p>Nail services and nail art training in Chennai.</p></div><div><a href="#about">About</a><a href="#services">Nail Services</a><a href="#courses">Courses</a><a href="#gallery">Gallery</a><a href="admin.html">Demo Admin</a></div><div><a href="#services">Manicure</a><a href="#services">Nail Extensions</a><a href="#courses">Nail Art Training</a></div><div><a href="tel:+918828659770">088286 59770</a><span>Chetpet, Chennai 600031</span></div></div><p class="cp">© 2026 Bluesky Nail Academy. Frontend demo.</p><button id="top" aria-label="Back to top">↑</button></footer>
+
+<div class="modal" id="modal"><div class="mb"><button class="x" data-x aria-label="Close">×</button><div id="mc"></div></div></div>
+<div class="modal lb" id="lb"><button class="x" data-x aria-label="Close">×</button><button class="lp" id="lp" aria-label="Previous">‹</button><figure><img id="li" alt=""><figcaption id="lc"></figcaption></figure><button class="ln" id="ln" aria-label="Next">›</button></div>
+<script src="script.js"></script></body></html>

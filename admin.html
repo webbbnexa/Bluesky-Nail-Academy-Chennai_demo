@@ -1,0 +1,7 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Demo Admin | Bluesky Nail Academy</title><link rel="stylesheet" href="admin.css"></head><body>
+<header><h1>Demo Admin</h1><a href="index.html">Back to website</a></header>
+<p class="warn">Demonstration only. No login or security. Rows marked “Sample” are demo data. Records live in this browser's localStorage.</p>
+<div class="stats" id="stats"></div>
+<div class="tools"><input id="q" placeholder="Search name, phone or item"><select id="ft"><option value="">All requests</option><option value="service">Service bookings</option><option value="course">Course enquiries</option></select><select id="fs"><option value="">All statuses</option><option>Pending</option><option>Confirmed</option><option>Cancelled</option></select></div>
+<div class="wrap"><table><thead><tr><th>Name</th><th>Phone</th><th>Type</th><th>Service / course</th><th>Date</th><th>Time / batch</th><th>Status</th><th></th></tr></thead><tbody id="tb"></tbody></table></div>
+<div class="modal" id="m"><div class="mb"><button class="x" id="mx" aria-label="Close">×</button><div id="mc"></div></div></div><script src="admin.js"></script></body></html>
